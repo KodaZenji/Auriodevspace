@@ -8,7 +8,7 @@ export const JOB_BOARDS: JobCategory[] = [
       { name: "Crypto Jobs List", url: "https://cryptojobslist.com/web3", tag: "HOT" },
       { name: "Web3.career", url: "https://web3.career/remote-jobs", tag: "HOT" },
       { name: "Cryptocurrency Jobs", url: "https://cryptocurrencyjobs.co/engineering/" },
-      
+
       { name: "UseWeb3 Jobs", url: "https://www.useweb3.xyz/grants" },
       { name: "Superteam Earn", url: "https://earn.superteam.fun", tag: "BOUNTIES" },
       { name: "Gitcoin grants", url: "https://gitcoin.co/program", tag: "BOUNTIES" },
@@ -27,6 +27,31 @@ export const JOB_BOARDS: JobCategory[] = [
       { name: "Contra", url: "https://contra.com/jobs" },
       { name: "Remote.co", url: "https://remote.co/remote-jobs/developer/" },
       { name: "Toptal", url: "https://www.toptal.com/developers" },
+      // NEW
+      { name: "Jobspresso", url: "https://jobspresso.co" },
+      { name: "Hiring Cafe", url: "https://hiring.cafe", tag: "HOT" },
+      { name: "EntryLevelJobs", url: "https://entryleveljobs.me" },
+    ],
+  },
+  {
+    
+    category: "AI Platforms",
+    emoji: "🤖",
+    sites: [
+      { name: "micro1", url: "https://jobs.micro1.ai", tag: "HOT" },
+      { name: "Mercor", url: "https://mercor.com", tag: "HOT" },
+      { name: "Telus International AI", url: "https://app.telusinternational.ai/" },
+      { name: "OpenTrain AI", url: "https://www.opentrain.ai" },
+      { name: "Cohere Careers", url: "https://cohere.com/careers" },
+      { name: "Welo Data", url: "https://welodata.ai" },
+      { name: "Luel AI", url: "https://app.luel.ai" },
+      { name: "Appen CrowdGen", url: "https://crowdgen.com" },
+      { name: "Corpshore AI (Nigeria)", url: "https://platform.corpshore.ai/nigeria" },
+      { name: "YPAI Freelancer", url: "https://freelancer.ypai.ai/jobs/openings/" },
+      { name: "Digivante", url: "https://digivante.com" },
+      { name: "DataLens Africa", url: "https://datalens.africa/careers" },
+      { name: "LeanGoogs AI", url: "https://leangoogsai.org" },
+      { name: "Equalyz Crowd", url: "https://www.crowd.equalyz.ai" },
     ],
   },
   {
@@ -36,7 +61,7 @@ export const JOB_BOARDS: JobCategory[] = [
       { name: "Andela Talent", url: "https://andela.com/", tag: "HOT" },
       { name: "Talent500", url: "https://talent500.co" },
       { name: "Jobberman Tech", url: "https://www.jobberman.com/it-software" },
-     
+
     ],
   },
   {
@@ -44,7 +69,7 @@ export const JOB_BOARDS: JobCategory[] = [
   emoji: "🏆",
   sites: [
     { name: "HackList", url: "https://hacklist.io", tag: "HOT" },
-  
+
     { name: "Devpost", url: "https://devpost.com/hackathons", tag: "HOT" },
     { name: "DoraHacks", url: "https://dorahacks.io/hackathon", tag: "WEB3" },
     { name: "Superteam Earn", url: "https://earn.superteam.fun", tag: "WEB3" },
