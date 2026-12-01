@@ -34,7 +34,7 @@ export const JOB_BOARDS: JobCategory[] = [
     ],
   },
   {
-    
+    // NEW CATEGORY: AI annotation, training, evaluation + remote dev work
     category: "AI Platforms",
     emoji: "🤖",
     sites: [
@@ -45,10 +45,10 @@ export const JOB_BOARDS: JobCategory[] = [
       { name: "Cohere Careers", url: "https://cohere.com/careers" },
       { name: "Welo Data", url: "https://welodata.ai" },
       { name: "Luel AI", url: "https://app.luel.ai" },
-      { name: "Appen CrowdGen", url: "https://crowdgen.com" },
+      { name: "Appen Experts (CrowdGen)", url: "https://appenexperts.com" },
       { name: "Corpshore AI (Nigeria)", url: "https://platform.corpshore.ai/nigeria" },
       { name: "YPAI Freelancer", url: "https://freelancer.ypai.ai/jobs/openings/" },
-      { name: "Digivante", url: "https://digivante.com" },
+      { name: "Digivante Testers", url: "https://www.digivante.com/crowdtesting-community/become-a-tester/" },
       { name: "DataLens Africa", url: "https://datalens.africa/careers" },
       { name: "LeanGoogs AI", url: "https://leangoogsai.org" },
       { name: "Equalyz Crowd", url: "https://www.crowd.equalyz.ai" },
@@ -82,7 +82,7 @@ export const OUTREACH_SCRIPT = `Hi [Name],
 
 I'm (Your Name), a Web3/frontend developer based in West Africa. I built BaseMatch (basematch.app) — a Web3 dating protocol on Base L2 using Next.js, RainbowKit, Wagmi, OnchainKit, and Coinbase Paymaster, with a Farcaster Mini App integration. I also deployed a government document automation system currently in active institutional use at the Edo State House of Assembly, Nigeria. (Replace these with your projects and pitch)
 
-I'm actively looking for remote opportunities at mid-level to senior dev frontend or Web3 roles. I ship real things, I work independently, and I'm deeply embedded in the Base ecosystem.
+I'm actively looking for remote opportunities at emtry to mid-level frontend or Web3 roles. I ship real things, I work independently, and I'm deeply embedded into the crypto Twitter community.
 
 Would you be open to a quick chat, or know someone who might be hiring?
 
