@@ -38,8 +38,9 @@ export const JOB_BOARDS: JobCategory[] = [
     category: "AI Platforms",
     emoji: "🤖",
     sites: [
-      { name: "micro1", url: "https://jobs.micro1.ai", tag: "HOT" },
-      { name: "Mercor", url: "https://mercor.com", tag: "HOT" },
+      { name: "micro1", url: "https://refer.micro1.ai/referral/jobs?referralCode=774dbd10-2e82-402a-a87c-f74bf7e4fb17&utm_source=referral&utm_medium=share&utm_campaign=job_referral", tag: "HOT" },
+      { name: "Mercor", url: "https://t.mercor.com/B4onC", tag: "HOT" },
+      { name: "Begun", url: "https://app.begun.com/refer/3cxw1e3ynj88" },
       { name: "Telus International AI", url: "https://app.telusinternational.ai/" },
       { name: "OpenTrain AI", url: "https://www.opentrain.ai" },
       { name: "Cohere Careers", url: "https://cohere.com/careers" },
